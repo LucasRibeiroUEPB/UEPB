@@ -16,7 +16,6 @@ public class SuapMain {
 		System.out.println(mensagem);
 		return leitor.nextDouble();
 	}
-	//teste
 	static void mostrarMenu() {
 			System.out.println("1 - Cadastrar Estudante");
 			System.out.println("2 - Cadastrar Componente");
